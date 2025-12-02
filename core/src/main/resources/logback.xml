@@ -1,0 +1,7 @@
+<configuration>
+  <variable name="LOGBACK_APPENDER" value="${LOGBACK_APPENDER:-json}" />
+  <include resource="logback-${LOGBACK_APPENDER}.xml"/>
+
+  <!-- configuration for specific loggers -->
+  <logger name="software.amazon" level="INFO"/>
+</configuration>

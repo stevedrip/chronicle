@@ -1,0 +1,13 @@
+<included>
+  <variable name="LOGBACK_LEVEL" value="${LOGBACK_LEVEL:-INFO}" />
+
+  <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+    <encoder>
+      <pattern>%d{YYYY-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+    </encoder>
+  </appender>
+
+  <root level="${LOGBACK_LEVEL}">
+    <appender-ref ref="CONSOLE"/>
+  </root>
+</included>

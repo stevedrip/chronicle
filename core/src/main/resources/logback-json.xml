@@ -1,0 +1,11 @@
+<included>
+  <variable name="LOGBACK_LEVEL" value="${LOGBACK_LEVEL:-INFO}" />
+
+  <appender name="JSON" class="ch.qos.logback.core.ConsoleAppender">
+    <encoder class="net.logstash.logback.encoder.LogstashEncoder" />
+  </appender>
+
+  <root level="${LOGBACK_LEVEL}">
+    <appender-ref ref="JSON"/>
+  </root>
+</included>
